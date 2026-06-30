@@ -1,0 +1,86 @@
+{
+  "name": "Theofilus Ogawa Gultom",
+  "title": "Electrical Engineering Student | Embedded Systems Enthusiast | Automation & IoT",
+
+  "description": "I am an Electrical Engineering student at Politeknik Negeri Semarang with a strong interest in Embedded Systems, Automation, Robotics, Internet of Things (IoT), and Industrial Electronics. I have hands-on experience in electrical assembly, wiring harness, troubleshooting, and prototype development through academic projects and industrial practice at PT Sumitomo Wiring Systems Batam Indonesia. I enjoy transforming ideas into practical engineering solutions and continuously improving my technical and problem-solving skills through real-world projects.",
+
+  "profileImage": "images/profile.jpeg",
+
+  "email": "theofilusogawa@gmail.com",
+
+  "phone": "+62 895-7092-40101",
+
+  "socialMedia": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/theofilus-ogawa-gultom-669a65388/?skipRedirect=true"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/theojaya"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/theo_fog"
+    }
+  ],
+
+  "cv": {
+    "text": "Download CV",
+    "file": "docs/CV THEOFILUS OGAWA GULTOM.pdf",
+    "icon": "fas fa-file-pdf"
+  },
+
+  "skills": [
+    {
+      "name": "Embedded Systems",
+      "icon": "fas fa-microchip",
+      "level": 95
+    },
+    {
+      "name": "Automation Systems",
+      "icon": "fas fa-gears",
+      "level": 90
+    },
+    {
+      "name": "Internet of Things",
+      "icon": "fas fa-wifi",
+      "level": 90
+    },
+    {
+      "name": "PLC Programming",
+      "icon": "fas fa-industry",
+      "level": 80
+    },
+    {
+      "name": "Electrical Wiring",
+      "icon": "fas fa-bolt",
+      "level": 95
+    },
+    {
+      "name": "Electronics Assembly",
+      "icon": "fas fa-screwdriver-wrench",
+      "level": 95
+    },
+    {
+      "name": "Troubleshooting",
+      "icon": "fas fa-toolbox",
+      "level": 90
+    },
+    {
+      "name": "Arduino & Microcontroller",
+      "icon": "fas fa-memory",
+      "level": 90
+    },
+    {
+      "name": "Circuit Design",
+      "icon": "fas fa-diagram-project",
+      "level": 85
+    },
+    {
+      "name": "Robotics",
+      "icon": "fas fa-robot",
+      "level": 85
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Stair-Climbing Robot",
+    "year": "2025",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Hardware & Embedded System Developer",
+    "description": "Designed and developed a stair-climbing robot capable of navigating stair obstacles using a custom mechanical structure, motor control, and embedded electronics. Responsible for hardware integration, mechanical assembly, and system testing to improve stability and climbing performance.",
+    "image": "images/stair-climbing-robot.jpeg",
+    "link": "https://youtu.be/U4kH9JHP1bQ"
+  },
+  {
+    "title": "Electronic Safe (Smart Locker)",
+    "year": "2024",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Embedded System Developer",
+    "description": "Developed a microcontroller-based electronic safe featuring password authentication, digital locking mechanism, LCD display, and security indicators.",
+    "image": "images/electronic-safe.jpeg",
+    "link": "https://drive.google.com/file/d/1S_-D__NlWxzZtYaGVvNX5VZjzkqK_RBV/view?usp=drivesdk"
+  },
+  {
+    "title": "Solar Panel Prototype System",
+    "year": "2025",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Electrical System Designer",
+    "description": "Designed and assembled a small-scale solar power prototype including photovoltaic panel installation, voltage testing, battery charging, electrical wiring, and basic load management.",
+    "image": "images/solar-panel.jpeg",
+    "link": "https://github.com/HabibMuhammad05?tab=repositories"
+  },
+  {
+    "title": "Color Detection Mobile Robot",
+    "year": "2026",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Embedded System & Control Programmer",
+    "description": "Developed an autonomous mobile robot using OpenCV to detect traffic light colors and ultrasonic sensors for obstacle avoidance.",
+    "image": "images/color-detection-robot.jpeg",
+    "link": " "
+  },
+  {
+    "title": "Smart Wheelchair Prototype",
+    "year": "2026",
+    "partner": "Final Project",
+    "role": "Control System Developer",
+    "description": "Designed an intelligent wheelchair prototype utilizing computer vision, OpenCV, and ultrasonic sensors for autonomous navigation and obstacle detection.",
+    "image": "images/smart-wheelchair.png",
+    "link": "  "
+  },
+  {
+  "title": "Automatic Street Lighting Control System using ATmega328P",
+  "year": "2024",
+  "partner": "Politeknik Negeri Semarang",
+  "role": "Embedded System Developer",
+  "description": "Designed and implemented an automatic street lighting system using the ATmega328P microcontroller programmed in AVR Assembly Language. The system utilizes an LDR sensor to detect ambient light intensity and automatically controls multiple street lights through digital output ports, providing an energy-efficient lighting solution for outdoor environments.",
+  "image": "images/street-light-atmega328p.png",
+  "link": "https://www.youtube.com/watch?v=MVJLKNCf_pg"
+}
+
+  
+]

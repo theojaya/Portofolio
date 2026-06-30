@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Smkn 5 Batam",
+		"logo": "images/ntust-logo.png",
+        "major": "Teknik Elektronika Industri",
+        "year": "2020 - 2023",
+        "description": "GPA 85 of 100"
+    },
+    {
+        "university": "Politeknik Negeri Semarang",
+		"logo": "images/polines-logo.png",
+        "major": "Teknologi Rekayasa Elektronika",
+        "year": "2023 - 2027"   ,
+        "description": "GPA 3.4 of 4; Currently pursuing a Bachelor's Applied Degree in Electronic Engineering Technology with a focus on Embedded Systems, Automation, Internet of Things (IoT), Robotics, and Industrial Electronics. Actively involved in hardware development projects, industrial-based learning, and student organizations to strengthen both technical and leadership competencies."
+    }
+]
